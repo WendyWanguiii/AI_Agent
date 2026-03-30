@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment files
+.env
+venv/
+.env/
+
+# Logs or runtime memory
+memory.txt
+
+# Temporary input files
+input.txt
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# VS Code settings (optional)
+.vscode/
